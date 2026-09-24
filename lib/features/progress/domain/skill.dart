@@ -1,0 +1,283 @@
+/// The single source of truth for the curriculum. Both the Skill Tracker and
+/// the Roadmap are derived from this list, so they can no longer disagree.
+enum RoadmapPhase {
+  dart('Dart Foundations'),
+  ui('Flutter UI & Interaction'),
+  stateAndNetworking('State Management & Networking'),
+  backendAndStorage('Firebase & Local Storage'),
+  architecture('Architecture & Code Quality'),
+  portfolio('Portfolio & Career');
+
+  const RoadmapPhase(this.title);
+
+  final String title;
+}
+
+class Skill {
+  const Skill(this.id, this.title, this.phase, {this.day});
+
+  /// Persisted as the storage key. Renaming an id silently drops the user's
+  /// saved progress for it, so treat ids as permanent.
+  final String id;
+  final String title;
+  final RoadmapPhase phase;
+
+  /// The lesson that teaches this skill; null for portfolio milestones.
+  final int? day;
+}
+
+/// The most recent lesson in the dashboard. A test asserts every day up to
+/// this one has at least one tracked skill.
+const latestLessonDay = 35;
+
+const skillCatalog = <Skill>[
+  // Dart Foundations
+  Skill(
+    'dart_basics',
+    'Variables, types & null safety',
+    RoadmapPhase.dart,
+    day: 1,
+  ),
+  Skill('dart_oop', 'Classes, interfaces & mixins', RoadmapPhase.dart, day: 2),
+  Skill(
+    'dart_async',
+    'Futures, async/await & Streams',
+    RoadmapPhase.dart,
+    day: 2,
+  ),
+
+  // Flutter UI & Interaction
+  Skill(
+    'ui_layouts',
+    'Column, Row, Stack & Container',
+    RoadmapPhase.ui,
+    day: 3,
+  ),
+  Skill(
+    'ui_lists',
+    'ListView.builder, GridView & Dismissible',
+    RoadmapPhase.ui,
+    day: 4,
+  ),
+  Skill('ui_forms', 'Forms, controllers & validation', RoadmapPhase.ui, day: 5),
+  Skill('ui_navigation', 'Navigator push & pop', RoadmapPhase.ui, day: 6),
+  Skill(
+    'ui_implicit_animations',
+    'Implicit animations',
+    RoadmapPhase.ui,
+    day: 7,
+  ),
+  Skill(
+    'ui_value_notifier',
+    'ValueNotifier & targeted rebuilds',
+    RoadmapPhase.ui,
+    day: 8,
+  ),
+  Skill('ui_slivers', 'Slivers & CustomScrollView', RoadmapPhase.ui, day: 26),
+  Skill(
+    'ui_responsive',
+    'Responsive & adaptive layouts',
+    RoadmapPhase.ui,
+    day: 29,
+  ),
+  Skill(
+    'ui_explicit_animations',
+    'Explicit animations & Hero',
+    RoadmapPhase.ui,
+    day: 30,
+  ),
+
+  // State Management & Networking
+  Skill(
+    'net_rest',
+    'REST APIs, JSON & FutureBuilder',
+    RoadmapPhase.stateAndNetworking,
+    day: 9,
+  ),
+  Skill(
+    'state_riverpod',
+    'Riverpod basics',
+    RoadmapPhase.stateAndNetworking,
+    day: 10,
+  ),
+  Skill(
+    'state_riverpod_async',
+    'FutureProvider & async state',
+    RoadmapPhase.stateAndNetworking,
+    day: 11,
+  ),
+  Skill(
+    'net_lists',
+    'Rendering API data in lists',
+    RoadmapPhase.stateAndNetworking,
+    day: 12,
+  ),
+  Skill(
+    'net_models',
+    'Type-safe models with fromJson',
+    RoadmapPhase.stateAndNetworking,
+    day: 13,
+  ),
+  Skill('net_post', 'POST requests', RoadmapPhase.stateAndNetworking, day: 14),
+  Skill(
+    'net_dio',
+    'Dio client setup',
+    RoadmapPhase.stateAndNetworking,
+    day: 15,
+  ),
+  Skill(
+    'net_interceptors',
+    'Dio interceptors',
+    RoadmapPhase.stateAndNetworking,
+    day: 22,
+  ),
+  Skill(
+    'net_freezed',
+    'Freezed & code generation',
+    RoadmapPhase.stateAndNetworking,
+    day: 23,
+  ),
+  Skill('state_bloc', 'BLoC & Cubit', RoadmapPhase.stateAndNetworking, day: 24),
+  Skill(
+    'nav_go_router',
+    'GoRouter & deep linking',
+    RoadmapPhase.stateAndNetworking,
+    day: 25,
+  ),
+  Skill(
+    'net_websockets',
+    'WebSockets & real-time data',
+    RoadmapPhase.stateAndNetworking,
+    day: 28,
+  ),
+  Skill(
+    'state_notifier',
+    'Notifier & AsyncNotifier',
+    RoadmapPhase.stateAndNetworking,
+    day: 31,
+  ),
+
+  // Firebase & Local Storage
+  Skill(
+    'fb_auth',
+    'Firebase Authentication',
+    RoadmapPhase.backendAndStorage,
+    day: 16,
+  ),
+  Skill(
+    'store_prefs',
+    'SharedPreferences',
+    RoadmapPhase.backendAndStorage,
+    day: 17,
+  ),
+  Skill(
+    'fb_firestore',
+    'Cloud Firestore',
+    RoadmapPhase.backendAndStorage,
+    day: 18,
+  ),
+  Skill(
+    'store_hive',
+    'Hive local database',
+    RoadmapPhase.backendAndStorage,
+    day: 27,
+  ),
+  Skill(
+    'store_persisted_state',
+    'Persisting app state with Hive + Riverpod',
+    RoadmapPhase.backendAndStorage,
+    day: 35,
+  ),
+
+  // Architecture & Code Quality
+  Skill(
+    'arch_clean',
+    'Clean Architecture layers',
+    RoadmapPhase.architecture,
+    day: 19,
+  ),
+  Skill(
+    'arch_di',
+    'Dependency injection with get_it',
+    RoadmapPhase.architecture,
+    day: 20,
+  ),
+  Skill(
+    'test_basics',
+    'Unit & widget testing',
+    RoadmapPhase.architecture,
+    day: 21,
+  ),
+  Skill(
+    'arch_errors',
+    'Typed failures & error architecture',
+    RoadmapPhase.architecture,
+    day: 32,
+  ),
+  Skill(
+    'test_mocks',
+    'Mocking with mocktail',
+    RoadmapPhase.architecture,
+    day: 33,
+  ),
+  Skill(
+    'test_bloc_golden',
+    'bloc_test & golden tests',
+    RoadmapPhase.architecture,
+    day: 34,
+  ),
+
+  // Portfolio & Career
+  Skill('proj_ecommerce', 'Build an e-commerce app', RoadmapPhase.portfolio),
+  Skill('proj_chat', 'Build a real-time chat app', RoadmapPhase.portfolio),
+  Skill(
+    'proj_hardening',
+    'Add error handling & tests to your projects',
+    RoadmapPhase.portfolio,
+  ),
+  Skill(
+    'proj_github',
+    'Publish projects with READMEs & screenshots',
+    RoadmapPhase.portfolio,
+  ),
+  Skill('proj_ci', 'Run tests automatically in CI', RoadmapPhase.portfolio),
+  Skill('proj_interviews', 'Practise mock interviews', RoadmapPhase.portfolio),
+];
+
+List<Skill> skillsIn(RoadmapPhase phase) =>
+    skillCatalog.where((s) => s.phase == phase).toList(growable: false);
+
+/// Written only when the progress box is created for the first time: the
+/// lessons you built yourself (days 1–28) and the projects already done.
+final Set<String> initialCompletedSkillIds = {
+  for (final skill in skillCatalog)
+    if (skill.day != null && skill.day! <= 28) skill.id,
+  'proj_ecommerce',
+  'proj_chat',
+  'proj_hardening',
+};
+
+/// Collapses lesson days into a readable range, e.g. `Days 3–8, 26, 29–30`.
+String describeDays(Iterable<int> days) {
+  final sorted = days.toSet().toList()..sort();
+  if (sorted.isEmpty) return '';
+
+  final parts = <String>[];
+  var start = sorted.first;
+  var previous = start;
+
+  void closeRange() =>
+      parts.add(start == previous ? '$start' : '$start–$previous');
+
+  for (final day in sorted.skip(1)) {
+    if (day == previous + 1) {
+      previous = day;
+      continue;
+    }
+    closeRange();
+    start = previous = day;
+  }
+  closeRange();
+
+  return '${sorted.length == 1 ? 'Day' : 'Days'} ${parts.join(', ')}';
+}

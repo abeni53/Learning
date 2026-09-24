@@ -1,0 +1,480 @@
+import 'package:flutter/material.dart';
+import 'day1_lesson.dart';
+import 'day2_lesson.dart';
+import 'day3_lesson.dart';
+import 'day4_lesson.dart';
+import 'day5_lesson.dart';
+import 'day6_lesson.dart';
+import 'day7_lesson.dart';
+import 'day8_lesson.dart';
+import 'day9_lesson.dart';
+import 'day10_lesson.dart';
+import 'day11_lesson.dart';
+import 'day12_lesson.dart';
+import 'day13_lesson.dart';
+import 'day14_lesson.dart';
+import 'day15_lesson.dart';
+import 'day16_lesson.dart';
+import 'day17_lesson.dart';
+import 'day18_lesson.dart';
+import '../features/random_quote/presentation/screens/day19_lesson.dart';
+import 'day20_lesson.dart';
+import 'day21_lesson.dart';
+import 'day22_lesson.dart';
+import 'day23_lesson.dart';
+import 'day24_lesson.dart';
+import 'day25_lesson.dart';
+import 'day26_lesson.dart';
+import 'day27_lesson.dart';
+import 'day28_lesson.dart';
+import 'day29_lesson.dart';
+import 'day30_lesson.dart';
+import 'day31_lesson.dart';
+import 'day32_lesson.dart';
+import 'day33_lesson.dart';
+import 'day34_lesson.dart';
+import 'day35_lesson.dart';
+
+class LessonsDashboard extends StatelessWidget {
+  const LessonsDashboard({super.key});
+
+  List<Map<String, dynamic>> get lessons => [
+    {
+      'day': 'Day 1',
+      'title': 'Dart Core & Null Safety',
+      'description':
+          'Master variables, collections, null-safety, and basic classes.',
+      'icon': Icons.looks_one,
+      'color': Colors.blue,
+      'screen': Day1LessonView(),
+    },
+    {
+      'day': 'Day 2',
+      'title': 'Advanced OOP & Async',
+      'description':
+          'Interfaces, mixins, async/await Futures, and real-time Streams.',
+      'icon': Icons.flash_on,
+      'color': Colors.teal,
+      'screen': Day2LessonView(),
+    },
+    {
+      'day': 'Day 3',
+      'title': 'Flutter Layouts & UI Tree',
+      'description':
+          'Building custom screens with Column, Row, Container, Stack, and Expanded.',
+      'icon': Icons.widgets,
+      'color': Colors.orange,
+      'screen': Day3LessonView(),
+    },
+    {
+      'day': 'Day 4',
+      'title': 'Lists, Grids & Performance',
+      'description':
+          'Lazy-loading with ListView.builder, GridView.builder, and Dismissible lists.',
+      'icon': Icons.view_list,
+      'color': Colors.purple,
+      'screen': Day4LessonView(),
+    },
+    {
+      'day': 'Day 5',
+      'title': 'Forms & User Validation',
+      'description':
+          'Working with TextEditingController, form states, and Regex email validations.',
+      'icon': Icons.assignment_outlined,
+      'color': Colors.green,
+      'screen': Day5LessonView(),
+    },
+    {
+      'day': 'Day 6',
+      'title': 'Navigation & Routing',
+      'description':
+          'Moving between screens using Navigator.push and Navigator.pop.',
+      'icon': Icons.route,
+      'color': Colors.indigo,
+      'screen': Day6LessonView(),
+    },
+    {
+      'day': 'Day 7',
+      'title': 'Implicit Animations',
+      'description':
+          'Bring UI to life with AnimatedContainer, AnimatedOpacity & CrossFade.',
+      'icon': Icons.animation,
+      'color': Colors.pink,
+      'screen': const Day7LessonView(),
+    },
+    {
+      'day': 'Day 8',
+      'title': 'State Management Basics',
+      'description':
+          'Beyond setState: Optimizing rebuilds using ValueNotifier and ValueListenableBuilder.',
+      'icon': Icons.account_tree,
+      'color': Colors.cyan,
+      'screen': const Day8LessonView(),
+    },
+    {
+      'day': 'Day 9',
+      'title': 'REST APIs & JSON',
+      'description':
+          'Fetch live internet data, parse JSON, and handle loading states with FutureBuilder.',
+      'icon': Icons.wifi,
+      'color': Colors.blueAccent,
+      'screen': const Day9LessonView(),
+    },
+    {
+      'day': 'Day 10',
+      'title': 'Riverpod State Management',
+      'description':
+          'Manage global state across multiple screens using flutter_riverpod.',
+      'icon': Icons.waves,
+      'color': Colors.indigo,
+      'screen': const Day10LessonView(),
+    },
+    {
+      'day': 'Day 11',
+      'title': 'Riverpod & APIs',
+      'description':
+          'Use FutureProvider to automatically handle API Loading, Success, and Error states.',
+      'icon': Icons.cloud_sync,
+      'color': Colors.deepPurple,
+      'screen': const Day11LessonView(),
+    },
+    {
+      'day': 'Day 12',
+      'title': 'APIs & Lists',
+      'description':
+          'Fetch an array of JSON objects and render them beautifully using ListView.builder.',
+      'icon': Icons.list_alt,
+      'color': Colors.deepOrange,
+      'screen': const Day12LessonView(),
+    },
+    {
+      'day': 'Day 13',
+      'title': 'JSON to Dart Models',
+      'description':
+          'Stop using raw Maps! Convert API data into strict, type-safe Dart classes using fromJson.',
+      'icon': Icons.data_object,
+      'color': Colors.teal,
+      'screen': const Day13LessonView(),
+    },
+    {
+      'day': 'Day 14',
+      'title': 'POST Requests',
+      'description':
+          'Learn how to SEND data to a server (create posts, log in) using http.post().',
+      'icon': Icons.upload,
+      'color': Colors.pink,
+      'screen': const Day14LessonView(),
+    },
+    {
+      'day': 'Day 15',
+      'title': 'The Dio Package',
+      'description':
+          'Master the industry-standard HTTP client. Automatic JSON parsing, Base URLs, and Timeouts!',
+      'icon': Icons.rocket_launch,
+      'color': Colors.blue,
+      'screen': const Day15LessonView(),
+    },
+    {
+      'day': 'Day 16',
+      'title': 'Firebase Auth',
+      'description':
+          'Register, Login, and authenticate users in the cloud using Google Firebase!',
+      'icon': Icons.local_fire_department,
+      'color': Colors.orange,
+      'screen': const Day16LessonView(),
+    },
+    {
+      'day': 'Day 17',
+      'title': 'Local Storage',
+      'description':
+          'Save data directly to the device memory using SharedPreferences so it survives app restarts!',
+      'icon': Icons.save,
+      'color': Colors.lightGreen,
+      'screen': const Day17LessonView(),
+    },
+    {
+      'day': 'Day 18',
+      'title': 'Cloud Firestore',
+      'description':
+          'Connect your app to a real-time Cloud Database. Data instantly syncs across all devices!',
+      'icon': Icons.cloud_upload,
+      'color': Colors.orange,
+      'screen': const Day18LessonView(),
+    },
+    {
+      'day': 'Day 19',
+      'title': 'Clean Architecture',
+      'description':
+          'Organize your app like a pro! Learn the Domain, Data, and Presentation layer split.',
+      'icon': Icons.architecture,
+      'color': Colors.purple,
+      'screen': const Day19LessonView(),
+    },
+    {
+      'day': 'Day 20',
+      'title': 'Dependency Injection',
+      'description':
+          'Use get_it to instantly access your Databases and APIs from anywhere in the app.',
+      'icon': Icons.hub,
+      'color': Colors.cyan,
+      'screen': const Day20LessonView(),
+    },
+    {
+      'day': 'Day 21',
+      'title': 'Software Testing',
+      'description':
+          'Write Unit Tests and Widget Tests to prove your code works before shipping it!',
+      'icon': Icons.bug_report,
+      'color': Colors.red,
+      'screen': const Day21LessonView(),
+    },
+    {
+      'day': 'Day 22',
+      'title': 'REST API Masterclass',
+      'description': 'Dio Interceptors & Global Error Handling.',
+      'icon': Icons.network_check,
+      'color': Colors.deepPurple,
+      'screen': const Day22LessonView(),
+    },
+    {
+      'day': 'Day 23',
+      'title': 'Advanced JSON & Freezed',
+      'description':
+          'Use Code Generation to automatically write fromJson, toJson, and copyWith.',
+      'icon': Icons.code,
+      'color': Colors.teal,
+      'screen': const Day23LessonView(),
+    },
+    {
+      'day': 'Day 24',
+      'title': 'BLoC & Cubit Basics',
+      'description':
+          'The Enterprise Standard for State Management. Clean, predictable, and scalable.',
+      'icon': Icons.account_tree_outlined,
+      'color': Colors.blueAccent,
+      'screen': const Day24LessonView(),
+    },
+    {
+      'day': 'Day 25',
+      'title': 'Advanced Routing',
+      'description':
+          'GoRouter, URL Path Parameters, Query Parameters, and Deep Linking.',
+      'icon': Icons.link,
+      'color': Colors.indigo,
+      'screen': const Day25LessonView(),
+    },
+    {
+      'day': 'Day 26',
+      'title': 'Advanced Slivers',
+      'description':
+          'CustomScrollViews, Collapsing Headers, and combining Grids with Lists!',
+      'icon': Icons.view_day,
+      'color': Colors.deepPurpleAccent,
+      'screen': const Day26LessonView(),
+    },
+    {
+      'day': 'Day 27',
+      'title': 'Hive Local Database',
+      'description':
+          'High-performance NoSQL database for offline-first apps and caching.',
+      'icon': Icons.storage,
+      'color': Colors.amber,
+      'screen': const Day27LessonView(),
+    },
+    {
+      'day': 'Day 28',
+      'title': 'WebSockets & Real-time Chat',
+      'description':
+          'Keep a live two-way connection open with a server. Crucial for Chat Apps!',
+      'icon': Icons.chat_bubble_outline,
+      'color': Colors.pinkAccent,
+      'screen': const Day28LessonView(),
+    },
+    {
+      'day': 'Day 29',
+      'title': 'Responsive & Adaptive Layouts',
+      'description':
+          'LayoutBuilder, MediaQuery, breakpoints, and swapping NavigationBar for NavigationRail.',
+      'icon': Icons.devices,
+      'color': Colors.cyan,
+      'screen': const Day29LessonView(),
+    },
+    {
+      'day': 'Day 30',
+      'title': 'Explicit Animations',
+      'description':
+          'AnimationController, Tween, Curves, staggered Intervals, and Hero route transitions.',
+      'icon': Icons.movie_filter,
+      'color': Colors.pinkAccent,
+      'screen': const Day30LessonView(),
+    },
+    {
+      'day': 'Day 31',
+      'title': 'Notifier & AsyncNotifier',
+      'description':
+          'Modern Riverpod: Notifier, AsyncNotifier, AsyncValue.guard, and real error UI with retry.',
+      'icon': Icons.water_drop,
+      'color': Colors.lightBlue,
+      'screen': const Day31LessonView(),
+    },
+    {
+      'day': 'Day 32',
+      'title': 'Error Handling Architecture',
+      'description':
+          'Sealed Failure types, an exception mapper, the Result pattern, and one shared error widget.',
+      'icon': Icons.report_problem_outlined,
+      'color': Colors.redAccent,
+      'screen': const Day32LessonView(),
+    },
+    {
+      'day': 'Day 33',
+      'title': 'Testing with Mocks',
+      'description':
+          'mocktail, overriding providers with ProviderContainer, and widget tests that never hit the network.',
+      'icon': Icons.science_outlined,
+      'color': Colors.green,
+      'screen': const Day33LessonView(),
+    },
+    {
+      'day': 'Day 34',
+      'title': 'Cubit & Golden Tests',
+      'description':
+          'blocTest state sequences, seed/act/expect/verify, and pixel snapshots with matchesGoldenFile.',
+      'icon': Icons.verified_user_outlined,
+      'color': Colors.blueAccent,
+      'screen': const Day34LessonView(),
+    },
+    {
+      'day': 'Day 35',
+      'title': 'Persisting App State',
+      'description':
+          'Hive + Riverpod done properly: open before runApp, a repository seam, optimistic updates with rollback.',
+      'icon': Icons.save_as_outlined,
+      'color': Colors.amber,
+      'screen': const Day35LessonView(),
+    },
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Row(
+          children: const [
+            Icon(Icons.flutter_dash, color: Color(0xFF54C5F8)),
+            SizedBox(width: 12),
+            Text('Lessons Dashboard'),
+          ],
+        ),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          // Banner card
+          Container(
+            padding: const EdgeInsets.all(20),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                colors: [Color(0xFF02569B), Color(0xFF0175C2)],
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+              ),
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: const [
+                Text(
+                  '📚 Interactive Curriculum',
+                  style: TextStyle(
+                    color: Colors.white70,
+                    fontSize: 13,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                SizedBox(height: 8),
+                Text(
+                  'From Zero to Employed',
+                  style: TextStyle(
+                    fontSize: 22,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.white,
+                  ),
+                ),
+                SizedBox(height: 6),
+                Text(
+                  'Tap any card below to launch the live interactive playground for that day\'s lesson!',
+                  style: TextStyle(color: Colors.white70, fontSize: 13),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 24),
+
+          // Lesson List
+          ...lessons.map((lesson) {
+            return Card(
+              margin: const EdgeInsets.only(bottom: 16),
+              elevation: 2,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: ListTile(
+                contentPadding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 8,
+                ),
+                leading: CircleAvatar(
+                  backgroundColor: (lesson['color'] as Color).withAlpha(40),
+                  child: Icon(
+                    lesson['icon'] as IconData,
+                    color: lesson['color'] as Color,
+                  ),
+                ),
+                title: Row(
+                  children: [
+                    Text(
+                      lesson['day'] as String,
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        color: lesson['color'] as Color,
+                        fontSize: 13,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        lesson['title'] as String,
+                        style: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                  ],
+                ),
+                subtitle: Padding(
+                  padding: const EdgeInsets.only(top: 4.0),
+                  child: Text(
+                    lesson['description'] as String,
+                    style: const TextStyle(fontSize: 12),
+                  ),
+                ),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => lesson['screen'] as Widget,
+                    ),
+                  );
+                },
+              ),
+            );
+          }),
+        ],
+      ),
+    );
+  }
+}
