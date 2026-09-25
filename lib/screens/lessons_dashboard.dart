@@ -34,6 +34,7 @@ import 'day32_lesson.dart';
 import 'day33_lesson.dart';
 import 'day34_lesson.dart';
 import 'day35_lesson.dart';
+import 'day36_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -352,6 +353,15 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.save_as_outlined,
       'color': Colors.amber,
       'screen': const Day35LessonView(),
+    },
+    {
+      'day': 'Day 36',
+      'title': 'Keys & the Three Trees',
+      'description':
+          'Widget vs Element vs RenderObject, what BuildContext really is, and exactly when you need keys.',
+      'icon': Icons.account_tree_outlined,
+      'color': Colors.teal,
+      'screen': const Day36LessonView(),
     },
   ];
 
