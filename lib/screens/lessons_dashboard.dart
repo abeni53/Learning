@@ -35,6 +35,7 @@ import 'day33_lesson.dart';
 import 'day34_lesson.dart';
 import 'day35_lesson.dart';
 import 'day36_lesson.dart';
+import 'day37_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -362,6 +363,15 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.account_tree_outlined,
       'color': Colors.teal,
       'screen': const Day36LessonView(),
+    },
+    {
+      'day': 'Day 37',
+      'title': 'Pagination & Infinite Scroll',
+      'description':
+          'Load pages on scroll, guard duplicate requests, keep data when page 5 fails, and drop stale responses.',
+      'icon': Icons.all_inclusive,
+      'color': Colors.deepOrange,
+      'screen': const Day37LessonView(),
     },
   ];
 
