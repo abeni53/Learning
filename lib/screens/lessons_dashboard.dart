@@ -36,6 +36,7 @@ import 'day34_lesson.dart';
 import 'day35_lesson.dart';
 import 'day36_lesson.dart';
 import 'day37_lesson.dart';
+import 'day38_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -372,6 +373,15 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.all_inclusive,
       'color': Colors.deepOrange,
       'screen': const Day37LessonView(),
+    },
+    {
+      'day': 'Day 38',
+      'title': 'Secure Tokens & Auto Refresh',
+      'description':
+          'Store tokens safely, refresh expired ones in an interceptor, and turn five 401s into one refresh.',
+      'icon': Icons.key,
+      'color': Colors.indigo,
+      'screen': const Day38LessonView(),
     },
   ];
 
