@@ -50,3 +50,9 @@ app.*.map.json
 /android/app/google-services.json
 /ios/Runner/GoogleService-Info.plist
 /macos/Runner/GoogleService-Info.plist
+
+# Release signing. Losing these blocks app updates; leaking them lets others
+# publish as you.
+/android/key.properties
+*.jks
+*.keystore

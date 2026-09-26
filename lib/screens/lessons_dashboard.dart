@@ -38,6 +38,7 @@ import 'day36_lesson.dart';
 import 'day37_lesson.dart';
 import 'day38_lesson.dart';
 import 'day39_lesson.dart';
+import 'day40_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -392,6 +393,15 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.speed,
       'color': Colors.lightGreen,
       'screen': const Day39LessonView(),
+    },
+    {
+      'day': 'Day 40',
+      'title': 'Release Builds & Environments',
+      'description':
+          'Build modes, dev/prod config with --dart-define, Play Store signing, versioning and obfuscation.',
+      'icon': Icons.rocket_launch_outlined,
+      'color': Colors.deepPurple,
+      'screen': const Day40LessonView(),
     },
   ];
 
