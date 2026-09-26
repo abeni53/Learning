@@ -37,6 +37,7 @@ import 'day35_lesson.dart';
 import 'day36_lesson.dart';
 import 'day37_lesson.dart';
 import 'day38_lesson.dart';
+import 'day39_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -382,6 +383,15 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.key,
       'color': Colors.indigo,
       'screen': const Day38LessonView(),
+    },
+    {
+      'day': 'Day 39',
+      'title': 'Performance & DevTools',
+      'description':
+          'See rebuilds, lazy lists, work in build(), isolates and repaints — then measure it properly in DevTools.',
+      'icon': Icons.speed,
+      'color': Colors.lightGreen,
+      'screen': const Day39LessonView(),
     },
   ];
 
