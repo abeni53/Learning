@@ -50,6 +50,9 @@ dependencies:
   hive_flutter: ^1.1.0
   web_socket_channel: ^3.0.3
   flutter_secure_storage: ^11.2.0
+  flutter_localizations:
+    sdk: flutter
+  intl: any
 
 dev_dependencies:
   flutter_test:
@@ -66,6 +69,8 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  # Regenerates lib/l10n/app_localizations*.dart from the .arb files.
+  generate: true
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

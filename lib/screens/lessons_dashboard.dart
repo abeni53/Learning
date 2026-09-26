@@ -39,6 +39,7 @@ import 'day37_lesson.dart';
 import 'day38_lesson.dart';
 import 'day39_lesson.dart';
 import 'day40_lesson.dart';
+import 'day41_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -402,6 +403,15 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.rocket_launch_outlined,
       'color': Colors.deepPurple,
       'screen': const Day40LessonView(),
+    },
+    {
+      'day': 'Day 41',
+      'title': 'Localization (English & አማርኛ)',
+      'description':
+          'ARB files, generated AppLocalizations, plurals, select, and locale-aware dates and currency.',
+      'icon': Icons.translate,
+      'color': Colors.teal,
+      'screen': const Day41LessonView(),
     },
   ];
 

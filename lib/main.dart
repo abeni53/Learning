@@ -9,6 +9,7 @@ import 'features/progress/presentation/progress_provider.dart';
 import 'features/progress/presentation/roadmap_view.dart';
 import 'features/progress/presentation/skills_tracker_view.dart';
 import 'firebase_options.dart';
+import 'l10n/app_localizations.dart';
 import 'screens/lessons_dashboard.dart';
 
 void main() async {
@@ -41,6 +42,10 @@ class FlutterLearningApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Career Roadmap',
       debugShowCheckedModeBanner: false,
+      // Includes Material's own translations (date pickers, tooltips) for
+      // every locale the app's .arb files support.
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
       theme: ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(

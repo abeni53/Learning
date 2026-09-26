@@ -1,0 +1,15 @@
+{
+  "@@locale": "am",
+
+  "languageLabel": "ቋንቋ",
+  "yourName": "ስምዎ",
+  "greeting": "ሰላም፣ {name}!",
+  "cartSummary": "{count, plural, =0{ጋሪዎ ባዶ ነው} =1{በጋሪዎ ውስጥ 1 ዕቃ አለ} other{በጋሪዎ ውስጥ {count} ዕቃዎች አሉ}}",
+  "addItem": "ዕቃ ጨምር",
+  "removeItem": "ዕቃ ቀንስ",
+  "cartTotal": "ጠቅላላ፦ {amount}",
+  "todayIs": "ዛሬ {date} ነው",
+  "deliveryNote": "{method, select, pickup{ከሱቁ ይውሰዱ} delivery{እቤትዎ ድረስ ይደርሳል} other{የማድረሻ አማራጭ ይምረጡ}}",
+  "pickup": "ከሱቅ መውሰድ",
+  "delivery": "ማድረስ"
+}

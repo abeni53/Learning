@@ -1,0 +1,90 @@
+{
+  "@@locale": "en",
+
+  "languageLabel": "Language",
+  "@languageLabel": {
+    "description": "Label above the language picker."
+  },
+
+  "yourName": "Your name",
+  "@yourName": {
+    "description": "Hint for the name text field."
+  },
+
+  "greeting": "Hello, {name}!",
+  "@greeting": {
+    "description": "Personal welcome shown at the top of the demo card.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Abenezer"
+      }
+    }
+  },
+
+  "cartSummary": "{count, plural, =0{Your cart is empty} =1{1 item in your cart} other{{count} items in your cart}}",
+  "@cartSummary": {
+    "description": "How many items the shopping cart holds.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "addItem": "Add item",
+  "@addItem": {
+    "description": "Button that adds one item to the cart."
+  },
+
+  "removeItem": "Remove item",
+  "@removeItem": {
+    "description": "Button that removes one item from the cart."
+  },
+
+  "cartTotal": "Total: {amount}",
+  "@cartTotal": {
+    "description": "Cart total, formatted as money in the active locale.",
+    "placeholders": {
+      "amount": {
+        "type": "double",
+        "format": "currency",
+        "optionalParameters": {
+          "name": "ETB",
+          "decimalDigits": 2
+        }
+      }
+    }
+  },
+
+  "todayIs": "Today is {date}",
+  "@todayIs": {
+    "description": "Today's date, spelled out in the active locale.",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMEEEEd"
+      }
+    }
+  },
+
+  "deliveryNote": "{method, select, pickup{Pick up at the store} delivery{Delivered to your door} other{Choose a delivery option}}",
+  "@deliveryNote": {
+    "description": "Explains the chosen delivery method.",
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+
+  "pickup": "Pick up",
+  "@pickup": {
+    "description": "Delivery option: collect from the store."
+  },
+
+  "delivery": "Delivery",
+  "@delivery": {
+    "description": "Delivery option: sent to the customer's home."
+  }
+}
