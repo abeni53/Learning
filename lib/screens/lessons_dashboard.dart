@@ -58,6 +58,7 @@ import 'day56_lesson.dart';
 import 'day57_lesson.dart';
 import 'day58_lesson.dart';
 import 'day59_lesson.dart';
+import 'day60_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -574,6 +575,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.layers,
       'color': const Color(0xFF10AC84),
       'screen': const Day59LessonView(),
+    },
+    {
+      'day': 'Day 60',
+      'title': 'Performance, Frame Budget & Hardening',
+      'description': 'UI/Raster thread budgets, 16.6ms jank detection, Impeller and production obfuscation.',
+      'icon': Icons.speed,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day60LessonView(),
     },
   ];
 
