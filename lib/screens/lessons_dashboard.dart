@@ -418,6 +418,7 @@ class LessonsDashboard extends StatelessWidget {
       'day': 'Day 42',
       'title': 'Isolates & Background Concurrency',
       'description': 'Running heavy CPU work off the main UI thread with compute() and Isolates.',
+      'icon': Icons.memory,
       'color': const Color(0xFF00B4D8),
       'screen': const Day42LessonView(),
     },
