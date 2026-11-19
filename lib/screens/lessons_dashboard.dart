@@ -55,6 +55,7 @@ import 'day53_lesson.dart';
 import 'day54_lesson.dart';
 import 'day55_lesson.dart';
 import 'day56_lesson.dart';
+import 'day57_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -547,6 +548,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.dashboard_customize,
       'color': const Color(0xFF2C3E50),
       'screen': const Day56LessonView(),
+    },
+    {
+      'day': 'Day 57',
+      'title': 'WorkManager & Background Sync',
+      'description': 'Headless isolates, WorkManager job constraints, Doze mode and periodic background sync.',
+      'icon': Icons.schedule,
+      'color': const Color(0xFF1B1464),
+      'screen': const Day57LessonView(),
     },
   ];
 
