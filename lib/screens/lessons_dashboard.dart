@@ -48,6 +48,7 @@ import 'day46_lesson.dart';
 import 'day47_lesson.dart';
 import 'day48_lesson.dart';
 import 'day49_lesson.dart';
+import 'day50_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -484,6 +485,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.link,
       'color': const Color(0xFF0984E3),
       'screen': const Day49LessonView(),
+    },
+    {
+      'day': 'Day 50',
+      'title': 'Memory Profiling & Leak Prevention',
+      'description': 'DevTools memory analysis, subscription disposal and OOM leak prevention.',
+      'icon': Icons.memory_outlined,
+      'color': const Color(0xFF10AC84),
+      'screen': const Day50LessonView(),
     },
   ];
 
