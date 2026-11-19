@@ -46,6 +46,7 @@ import 'day44_lesson.dart';
 import 'day45_lesson.dart';
 import 'day46_lesson.dart';
 import 'day47_lesson.dart';
+import 'day48_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -466,6 +467,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.accessibility_new,
       'color': const Color(0xFF00B894),
       'screen': const Day47LessonView(),
+    },
+    {
+      'day': 'Day 48',
+      'title': 'CustomPainter & 2D Canvas',
+      'description': 'Direct Impeller/Skia canvas drawing, paths, cubic bezier curves and dials.',
+      'icon': Icons.brush,
+      'color': const Color(0xFFFF7675),
+      'screen': const Day48LessonView(),
     },
   ];
 
