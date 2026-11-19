@@ -54,6 +54,7 @@ import 'day52_lesson.dart';
 import 'day53_lesson.dart';
 import 'day54_lesson.dart';
 import 'day55_lesson.dart';
+import 'day56_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -538,6 +539,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.bluetooth_searching,
       'color': const Color(0xFF0984E3),
       'screen': const Day55LessonView(),
+    },
+    {
+      'day': 'Day 56',
+      'title': 'Deferred Components & Dynamic Modules',
+      'description': 'AOT code splitting, loadLibrary(), Play Feature Delivery and bundle size optimization.',
+      'icon': Icons.dashboard_customize,
+      'color': const Color(0xFF2C3E50),
+      'screen': const Day56LessonView(),
     },
   ];
 

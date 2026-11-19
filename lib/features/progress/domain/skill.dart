@@ -28,7 +28,7 @@ class Skill {
 
 /// The most recent lesson in the dashboard. A test asserts every day up to
 /// this one has at least one tracked skill.
-const latestLessonDay = 55;
+const latestLessonDay = 56;
 
 const skillCatalog = <Skill>[
   // Dart Foundations
@@ -182,6 +182,12 @@ const skillCatalog = <Skill>[
     'Bluetooth LE, GATT profiles & real-time sensor streams',
     RoadmapPhase.architecture,
     day: 55,
+  ),
+  Skill(
+    'deferred_components_aot',
+    'AOT code splitting, loadLibrary() & deferred components',
+    RoadmapPhase.architecture,
+    day: 56,
   ),
 
   // State Management & Networking
