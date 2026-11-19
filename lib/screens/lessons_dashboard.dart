@@ -53,6 +53,7 @@ import 'day51_lesson.dart';
 import 'day52_lesson.dart';
 import 'day53_lesson.dart';
 import 'day54_lesson.dart';
+import 'day55_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -529,6 +530,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.auto_awesome,
       'color': const Color(0xFF00D2D3),
       'screen': const Day54LessonView(),
+    },
+    {
+      'day': 'Day 55',
+      'title': 'Bluetooth LE & GATT Architecture',
+      'description': 'GAP advertising, GATT profiles, MTU negotiation and real-time hardware sensor streams.',
+      'icon': Icons.bluetooth_searching,
+      'color': const Color(0xFF0984E3),
+      'screen': const Day55LessonView(),
     },
   ];
 
