@@ -47,6 +47,7 @@ import 'day45_lesson.dart';
 import 'day46_lesson.dart';
 import 'day47_lesson.dart';
 import 'day48_lesson.dart';
+import 'day49_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -475,6 +476,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.brush,
       'color': const Color(0xFFFF7675),
       'screen': const Day48LessonView(),
+    },
+    {
+      'day': 'Day 49',
+      'title': 'Deep Linking & URL Routing',
+      'description': 'Universal Links, URL schemes, query parameters and routing fallbacks.',
+      'icon': Icons.link,
+      'color': const Color(0xFF0984E3),
+      'screen': const Day49LessonView(),
     },
   ];
 
