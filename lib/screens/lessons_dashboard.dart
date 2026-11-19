@@ -57,6 +57,7 @@ import 'day55_lesson.dart';
 import 'day56_lesson.dart';
 import 'day57_lesson.dart';
 import 'day58_lesson.dart';
+import 'day59_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -565,6 +566,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.notifications_active,
       'color': const Color(0xFFE65100),
       'screen': const Day58LessonView(),
+    },
+    {
+      'day': 'Day 59',
+      'title': 'Multi-Flavor & Environments',
+      'description': 'Android productFlavors, iOS schemes, compile-time configs and environment isolation.',
+      'icon': Icons.layers,
+      'color': const Color(0xFF10AC84),
+      'screen': const Day59LessonView(),
     },
   ];
 
