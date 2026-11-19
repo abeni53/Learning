@@ -59,6 +59,7 @@ import 'day57_lesson.dart';
 import 'day58_lesson.dart';
 import 'day59_lesson.dart';
 import 'day60_lesson.dart';
+import 'day61_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -583,6 +584,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.speed,
       'color': const Color(0xFF6C5CE7),
       'screen': const Day60LessonView(),
+    },
+    {
+      'day': 'Day 61',
+      'title': 'CI/CD Pipelines & Quality Gates',
+      'description': 'GitHub Actions, automated test matrices, coverage gates and store artifact distribution.',
+      'icon': Icons.integration_instructions,
+      'color': const Color(0xFF24292E),
+      'screen': const Day61LessonView(),
     },
   ];
 

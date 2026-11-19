@@ -28,7 +28,7 @@ class Skill {
 
 /// The most recent lesson in the dashboard. A test asserts every day up to
 /// this one has at least one tracked skill.
-const latestLessonDay = 60;
+const latestLessonDay = 61;
 
 const skillCatalog = <Skill>[
   // Dart Foundations
@@ -386,6 +386,12 @@ const skillCatalog = <Skill>[
     RoadmapPhase.portfolio,
   ),
   Skill('proj_ci', 'Run tests automatically in CI', RoadmapPhase.portfolio),
+  Skill(
+    'cicd_pipeline_quality_gates',
+    'GitHub Actions CI/CD, quality gates & test matrix automation',
+    RoadmapPhase.portfolio,
+    day: 61,
+  ),
   Skill('proj_interviews', 'Practise mock interviews', RoadmapPhase.portfolio),
 ];
 
