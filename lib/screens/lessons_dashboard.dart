@@ -56,6 +56,7 @@ import 'day54_lesson.dart';
 import 'day55_lesson.dart';
 import 'day56_lesson.dart';
 import 'day57_lesson.dart';
+import 'day58_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -556,6 +557,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.schedule,
       'color': const Color(0xFF1B1464),
       'screen': const Day57LessonView(),
+    },
+    {
+      'day': 'Day 58',
+      'title': 'Push Notifications & FCM Architecture',
+      'description': 'APNs/FCM tokens, 3 app lifecycle states, silent data pushes and deep link intent routing.',
+      'icon': Icons.notifications_active,
+      'color': const Color(0xFFE65100),
+      'screen': const Day58LessonView(),
     },
   ];
 
