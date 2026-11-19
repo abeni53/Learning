@@ -45,6 +45,7 @@ import 'day43_lesson.dart';
 import 'day44_lesson.dart';
 import 'day45_lesson.dart';
 import 'day46_lesson.dart';
+import 'day47_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -457,6 +458,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.palette_outlined,
       'color': const Color(0xFF6366F1),
       'screen': const Day46LessonView(),
+    },
+    {
+      'day': 'Day 47',
+      'title': 'Accessibility & Semantics Tree',
+      'description': 'Screen readers, VoiceOver/TalkBack testing, Semantics & MergeSemantics.',
+      'icon': Icons.accessibility_new,
+      'color': const Color(0xFF00B894),
+      'screen': const Day47LessonView(),
     },
   ];
 
