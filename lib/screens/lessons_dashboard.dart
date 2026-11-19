@@ -49,6 +49,7 @@ import 'day47_lesson.dart';
 import 'day48_lesson.dart';
 import 'day49_lesson.dart';
 import 'day50_lesson.dart';
+import 'day51_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -493,6 +494,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.memory_outlined,
       'color': const Color(0xFF10AC84),
       'screen': const Day50LessonView(),
+    },
+    {
+      'day': 'Day 51',
+      'title': 'GraphQL & WebSocket Subscriptions',
+      'description': 'GraphQL queries, avoiding over-fetching and live WebSocket subscription streams.',
+      'icon': Icons.hub_outlined,
+      'color': const Color(0xFFE535AB),
+      'screen': const Day51LessonView(),
     },
   ];
 
