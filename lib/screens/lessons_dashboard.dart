@@ -41,6 +41,7 @@ import 'day39_lesson.dart';
 import 'day40_lesson.dart';
 import 'day41_lesson.dart';
 import 'day42_lesson.dart';
+import 'day43_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -421,6 +422,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.memory,
       'color': const Color(0xFF00B4D8),
       'screen': const Day42LessonView(),
+    },
+    {
+      'day': 'Day 43',
+      'title': 'Offline-First & Background Sync',
+      'description': 'Optimistic UI updates, local mutation outbox and automatic background sync.',
+      'icon': Icons.cloud_off,
+      'color': const Color(0xFF2EC4B6),
+      'screen': const Day43LessonView(),
     },
   ];
 
