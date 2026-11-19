@@ -43,6 +43,7 @@ import 'day41_lesson.dart';
 import 'day42_lesson.dart';
 import 'day43_lesson.dart';
 import 'day44_lesson.dart';
+import 'day45_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -439,6 +440,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.security,
       'color': const Color(0xFFE63946),
       'screen': const Day44LessonView(),
+    },
+    {
+      'day': 'Day 45',
+      'title': 'CI/CD Pipelines & Crash Reporting',
+      'description': 'Automated GitHub Actions workflow, error boundaries and Crashlytics breadcrumbs.',
+      'icon': Icons.build_circle,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day45LessonView(),
     },
   ];
 
