@@ -42,6 +42,7 @@ import 'day40_lesson.dart';
 import 'day41_lesson.dart';
 import 'day42_lesson.dart';
 import 'day43_lesson.dart';
+import 'day44_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -430,6 +431,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.cloud_off,
       'color': const Color(0xFF2EC4B6),
       'screen': const Day43LessonView(),
+    },
+    {
+      'day': 'Day 44',
+      'title': 'Biometrics & App Lifecycle Privacy',
+      'description': 'PIN keypad, biometric challenge simulation and app switcher content obscuring.',
+      'icon': Icons.security,
+      'color': const Color(0xFFE63946),
+      'screen': const Day44LessonView(),
     },
   ];
 

@@ -28,7 +28,7 @@ class Skill {
 
 /// The most recent lesson in the dashboard. A test asserts every day up to
 /// this one has at least one tracked skill.
-const latestLessonDay = 43;
+const latestLessonDay = 44;
 
 const skillCatalog = <Skill>[
   // Dart Foundations
@@ -110,6 +110,12 @@ const skillCatalog = <Skill>[
     'Offline-first architecture & sync queues',
     RoadmapPhase.backendAndStorage,
     day: 43,
+  ),
+  Skill(
+    'security_biometrics',
+    'Biometric auth, lifecycle privacy & PIN locks',
+    RoadmapPhase.architecture,
+    day: 44,
   ),
 
   // State Management & Networking
