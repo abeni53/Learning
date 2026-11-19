@@ -44,6 +44,7 @@ import 'day42_lesson.dart';
 import 'day43_lesson.dart';
 import 'day44_lesson.dart';
 import 'day45_lesson.dart';
+import 'day46_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -448,6 +449,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.build_circle,
       'color': const Color(0xFF6C5CE7),
       'screen': const Day45LessonView(),
+    },
+    {
+      'day': 'Day 46',
+      'title': 'Design Systems & Atomic Tokens',
+      'description': 'ThemeExtensions, spacing/radius tokens and multi-variant atomic components.',
+      'icon': Icons.palette_outlined,
+      'color': const Color(0xFF6366F1),
+      'screen': const Day46LessonView(),
     },
   ];
 
