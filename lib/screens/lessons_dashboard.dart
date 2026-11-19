@@ -51,6 +51,7 @@ import 'day49_lesson.dart';
 import 'day50_lesson.dart';
 import 'day51_lesson.dart';
 import 'day52_lesson.dart';
+import 'day53_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -511,6 +512,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.phone_android_outlined,
       'color': const Color(0xFF00CEC9),
       'screen': const Day52LessonView(),
+    },
+    {
+      'day': 'Day 53',
+      'title': 'Secure Token Storage & Encryption',
+      'description': 'Hardware Keychain & Keystore, memory scrubbing and biometric-bound encryption.',
+      'icon': Icons.vpn_key_outlined,
+      'color': const Color(0xFFFFA801),
+      'screen': const Day53LessonView(),
     },
   ];
 
