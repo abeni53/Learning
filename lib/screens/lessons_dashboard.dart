@@ -61,6 +61,7 @@ import 'day59_lesson.dart';
 import 'day60_lesson.dart';
 import 'day61_lesson.dart';
 import 'day62_lesson.dart';
+import 'day63_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -601,6 +602,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.rocket_launch,
       'color': const Color(0xFF006266),
       'screen': const Day62LessonView(),
+    },
+    {
+      'day': 'Day 63',
+      'title': 'GitHub Portfolio & Architecture Showcase',
+      'description': 'Architecture diagrams, ADRs, trade-off matrices, and recruiter-ready repository polish.',
+      'icon': Icons.auto_awesome_motion,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day63LessonView(),
     },
   ];
 
