@@ -77,11 +77,7 @@ class _Day42LessonViewState extends State<Day42LessonView> with SingleTickerProv
   String _computationStatus = 'Idle (No computation running)';
   int? _primeResult;
   Duration? _executionTime;
-
-  // Raw Isolate state
-  SendPort? _workerSendPort;
   int? _fibResult;
-  bool _isIsolateReady = false;
 
   @override
   void initState() {
@@ -91,17 +87,6 @@ class _Day42LessonViewState extends State<Day42LessonView> with SingleTickerProv
       vsync: this,
       duration: const Duration(seconds: 2),
     )..repeat();
-
-    _initLongRunningIsolate();
-  }
-
-  Future<void> _initLongRunningIsolate() async {
-    final receivePort = ReceivePort();
-    await compute((_) => null, null); // warm up
-    // In Flutter, compute is the standard safe way across platforms (web + desktop + mobile)
-    setState(() {
-      _isIsolateReady = true;
-    });
   }
 
   @override
