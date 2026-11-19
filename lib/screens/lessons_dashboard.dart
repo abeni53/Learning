@@ -52,6 +52,7 @@ import 'day50_lesson.dart';
 import 'day51_lesson.dart';
 import 'day52_lesson.dart';
 import 'day53_lesson.dart';
+import 'day54_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -520,6 +521,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.vpn_key_outlined,
       'color': const Color(0xFFFFA801),
       'screen': const Day53LessonView(),
+    },
+    {
+      'day': 'Day 54',
+      'title': 'Skeletons & Micro-Interactions',
+      'description': 'Shimmer placeholders, perceived speed optimization and spring physics bursts.',
+      'icon': Icons.auto_awesome,
+      'color': const Color(0xFF00D2D3),
+      'screen': const Day54LessonView(),
     },
   ];
 
