@@ -60,6 +60,7 @@ import 'day58_lesson.dart';
 import 'day59_lesson.dart';
 import 'day60_lesson.dart';
 import 'day61_lesson.dart';
+import 'day62_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -592,6 +593,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.integration_instructions,
       'color': const Color(0xFF24292E),
       'screen': const Day61LessonView(),
+    },
+    {
+      'day': 'Day 62',
+      'title': 'Fastlane & Store Automation',
+      'description': 'iOS match code signing, Google Play supply, TestFlight and staged phased rollouts.',
+      'icon': Icons.rocket_launch,
+      'color': const Color(0xFF006266),
+      'screen': const Day62LessonView(),
     },
   ];
 
