@@ -62,6 +62,7 @@ import 'day60_lesson.dart';
 import 'day61_lesson.dart';
 import 'day62_lesson.dart';
 import 'day63_lesson.dart';
+import 'day64_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -610,6 +611,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.auto_awesome_motion,
       'color': const Color(0xFF6C5CE7),
       'screen': const Day63LessonView(),
+    },
+    {
+      'day': 'Day 64',
+      'title': 'System Design & Interview Mastery',
+      'description': '3-tree reconciliation, microtask event loops, offline outbox engines and system design.',
+      'icon': Icons.psychology,
+      'color': const Color(0xFF2C3E50),
+      'screen': const Day64LessonView(),
     },
   ];
 
