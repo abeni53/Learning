@@ -50,6 +50,7 @@ import 'day48_lesson.dart';
 import 'day49_lesson.dart';
 import 'day50_lesson.dart';
 import 'day51_lesson.dart';
+import 'day52_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -502,6 +503,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.hub_outlined,
       'color': const Color(0xFFE535AB),
       'screen': const Day51LessonView(),
+    },
+    {
+      'day': 'Day 52',
+      'title': 'Platform Channels & Native Interop',
+      'description': 'MethodChannel, native Kotlin/Swift calls, battery level and platform exceptions.',
+      'icon': Icons.phone_android_outlined,
+      'color': const Color(0xFF00CEC9),
+      'screen': const Day52LessonView(),
     },
   ];
 
