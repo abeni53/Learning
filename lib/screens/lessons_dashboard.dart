@@ -67,6 +67,7 @@ import 'day65_lesson.dart';
 import 'day66_lesson.dart';
 import 'day67_lesson.dart';
 import 'day68_lesson.dart';
+import 'day69_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -655,6 +656,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.monitor_heart,
       'color': const Color(0xFFD63031),
       'screen': const Day68LessonView(),
+    },
+    {
+      'day': 'Day 69',
+      'title': 'Security Hardening & Pinning',
+      'description': 'TLS SPKI certificate pinning, Dart obfuscation, secure storage & release security audits.',
+      'icon': Icons.security,
+      'color': const Color(0xFF2D3436),
+      'screen': const Day69LessonView(),
     },
   ];
 
