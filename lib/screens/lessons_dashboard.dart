@@ -64,6 +64,7 @@ import 'day62_lesson.dart';
 import 'day63_lesson.dart';
 import 'day64_lesson.dart';
 import 'day65_lesson.dart';
+import 'day66_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -628,6 +629,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.terminal,
       'color': const Color(0xFFE17055),
       'screen': const Day65LessonView(),
+    },
+    {
+      'day': 'Day 66',
+      'title': 'Package Publishing & OSS',
+      'description': 'Publish packages to pub.dev, pub points scoring, and open source contribution workflow.',
+      'icon': Icons.inventory_2,
+      'color': const Color(0xFF00B894),
+      'screen': const Day66LessonView(),
     },
   ];
 
