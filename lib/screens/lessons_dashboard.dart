@@ -65,6 +65,7 @@ import 'day63_lesson.dart';
 import 'day64_lesson.dart';
 import 'day65_lesson.dart';
 import 'day66_lesson.dart';
+import 'day67_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -637,6 +638,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.inventory_2,
       'color': const Color(0xFF00B894),
       'screen': const Day66LessonView(),
+    },
+    {
+      'day': 'Day 67',
+      'title': 'Engineering Leadership & Reviews',
+      'description': 'Constructive PR reviews, conventional comments, RFC checklists and tech debt triage.',
+      'icon': Icons.groups,
+      'color': const Color(0xFF0984E3),
+      'screen': const Day67LessonView(),
     },
   ];
 
