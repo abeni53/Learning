@@ -68,6 +68,7 @@ import 'day66_lesson.dart';
 import 'day67_lesson.dart';
 import 'day68_lesson.dart';
 import 'day69_lesson.dart';
+import 'day70_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -664,6 +665,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.security,
       'color': const Color(0xFF2D3436),
       'screen': const Day69LessonView(),
+    },
+    {
+      'day': 'Day 70',
+      'title': 'Capstone & Career Launchpad',
+      'description': 'XYZ resume bullet transformer, 70-day mastery summary & career launch checklist.',
+      'icon': Icons.workspace_premium,
+      'color': const Color(0xFFFDCB6E),
+      'screen': const Day70LessonView(),
     },
   ];
 
