@@ -63,6 +63,7 @@ import 'day61_lesson.dart';
 import 'day62_lesson.dart';
 import 'day63_lesson.dart';
 import 'day64_lesson.dart';
+import 'day65_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -619,6 +620,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.psychology,
       'color': const Color(0xFF2C3E50),
       'screen': const Day64LessonView(),
+    },
+    {
+      'day': 'Day 65',
+      'title': 'Live Coding Challenges',
+      'description': 'Timed coding challenges, LRU caches, tree traversals and interview strategy patterns.',
+      'icon': Icons.terminal,
+      'color': const Color(0xFFE17055),
+      'screen': const Day65LessonView(),
     },
   ];
 
