@@ -69,6 +69,7 @@ import 'day67_lesson.dart';
 import 'day68_lesson.dart';
 import 'day69_lesson.dart';
 import 'day70_lesson.dart';
+import 'day71_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -673,6 +674,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.workspace_premium,
       'color': const Color(0xFFFDCB6E),
       'screen': const Day70LessonView(),
+    },
+    {
+      'day': 'Day 71',
+      'title': 'Accessibility & Inclusive Design',
+      'description': 'Semantics tree auditing, WCAG contrast checking, screen reader testing & a11y checklists.',
+      'icon': Icons.accessibility_new,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day71LessonView(),
     },
   ];
 
