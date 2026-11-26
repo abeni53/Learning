@@ -70,6 +70,14 @@ import 'day68_lesson.dart';
 import 'day69_lesson.dart';
 import 'day70_lesson.dart';
 import 'day71_lesson.dart';
+import 'day72_lesson.dart';
+import 'day73_lesson.dart';
+import 'day74_lesson.dart';
+import 'day75_lesson.dart';
+import 'day76_lesson.dart';
+import 'day77_lesson.dart';
+import 'day78_lesson.dart';
+import 'day79_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -682,6 +690,70 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.accessibility_new,
       'color': const Color(0xFF6C5CE7),
       'screen': const Day71LessonView(),
+    },
+    {
+      'day': 'Day 72',
+      'title': 'i18n & l10n',
+      'description': 'ARB localization, ICU pluralization, locale switching & RTL layout support.',
+      'icon': Icons.translate,
+      'color': const Color(0xFF00CEC9),
+      'screen': const Day72LessonView(),
+    },
+    {
+      'day': 'Day 73',
+      'title': 'Advanced Animations',
+      'description': 'Curve visualizers, explicit controllers, staggered intervals & Hero transitions.',
+      'icon': Icons.animation,
+      'color': const Color(0xFFE84393),
+      'screen': const Day73LessonView(),
+    },
+    {
+      'day': 'Day 74',
+      'title': 'Design Patterns',
+      'description': 'Repository, Observer, Strategy, Factory patterns & avoiding God Widget anti-patterns.',
+      'icon': Icons.architecture,
+      'color': const Color(0xFF636E72),
+      'screen': const Day74LessonView(),
+    },
+    {
+      'day': 'Day 75',
+      'title': 'Modular Architecture',
+      'description': 'Melos mono-repos, feature package boundaries & dependency inversion.',
+      'icon': Icons.view_module,
+      'color': const Color(0xFF0984E3),
+      'screen': const Day75LessonView(),
+    },
+    {
+      'day': 'Day 76',
+      'title': 'GraphQL & Subscriptions',
+      'description': 'Queries, mutations, normalized caching & WebSocket real-time subscriptions.',
+      'icon': Icons.hub,
+      'color': const Color(0xFFE17055),
+      'screen': const Day76LessonView(),
+    },
+    {
+      'day': 'Day 77',
+      'title': 'AI/ML in Flutter',
+      'description': 'On-device TFLite inference, ML Kit & cloud Gemini API hybrid architectures.',
+      'icon': Icons.smart_toy,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day77LessonView(),
+    },
+    {
+      'day': 'Day 78',
+      'title': 'Web & Desktop',
+      'description': 'Responsive breakpoints, adaptive scaffolds & multi-platform distribution.',
+      'icon': Icons.devices,
+      'color': const Color(0xFF00B894),
+      'screen': const Day78LessonView(),
+    },
+    {
+      'day': 'Day 79',
+      'title': 'Analytics & A/B Testing',
+      'description': 'Conversion funnels, Firebase Analytics event taxonomy & Remote Config experiments.',
+      'icon': Icons.insights,
+      'color': const Color(0xFFFDCB6E),
+      'screen': const Day79LessonView(),
     },
   ];
 

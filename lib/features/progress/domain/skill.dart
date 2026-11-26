@@ -28,7 +28,7 @@ class Skill {
 
 /// The most recent lesson in the dashboard. A test asserts every day up to
 /// this one has at least one tracked skill.
-const latestLessonDay = 71;
+const latestLessonDay = 79;
 
 const skillCatalog = <Skill>[
   // Dart Foundations
@@ -451,6 +451,54 @@ const skillCatalog = <Skill>[
     'Semantics tree auditing, WCAG contrast & screen reader testing',
     RoadmapPhase.portfolio,
     day: 71,
+  ),
+  Skill(
+    'i18n_localization',
+    'ARB localization, ICU pluralization & RTL layout support',
+    RoadmapPhase.portfolio,
+    day: 72,
+  ),
+  Skill(
+    'advanced_animations_motion',
+    'Staggered animations, curves & Hero transitions',
+    RoadmapPhase.portfolio,
+    day: 73,
+  ),
+  Skill(
+    'design_patterns_antipatterns',
+    'Repository, Observer, Strategy patterns & avoiding anti-patterns',
+    RoadmapPhase.portfolio,
+    day: 74,
+  ),
+  Skill(
+    'modular_architecture_monorepo',
+    'Melos mono-repos, feature modules & dependency inversion',
+    RoadmapPhase.portfolio,
+    day: 75,
+  ),
+  Skill(
+    'graphql_realtime_subscriptions',
+    'GraphQL queries, mutations & WebSocket subscriptions',
+    RoadmapPhase.portfolio,
+    day: 76,
+  ),
+  Skill(
+    'ai_ml_flutter_integration',
+    'On-device TFLite inference & cloud Gemini API integration',
+    RoadmapPhase.portfolio,
+    day: 77,
+  ),
+  Skill(
+    'web_desktop_adaptation',
+    'Responsive breakpoints & adaptive Web/Desktop scaffolds',
+    RoadmapPhase.portfolio,
+    day: 78,
+  ),
+  Skill(
+    'monitoring_analytics_ab_testing',
+    'Conversion funnels, Firebase Analytics & A/B testing',
+    RoadmapPhase.portfolio,
+    day: 79,
   ),
   Skill('proj_interviews', 'Practise mock interviews', RoadmapPhase.portfolio),
 ];
