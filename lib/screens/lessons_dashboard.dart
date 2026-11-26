@@ -78,6 +78,7 @@ import 'day76_lesson.dart';
 import 'day77_lesson.dart';
 import 'day78_lesson.dart';
 import 'day79_lesson.dart';
+import 'day80_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -754,6 +755,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.insights,
       'color': const Color(0xFFFDCB6E),
       'screen': const Day79LessonView(),
+    },
+    {
+      'day': 'Day 80',
+      'title': 'Custom RenderObjects',
+      'description': 'BoxConstraints layout protocol, RenderBox performLayout, paint & lifecycle.',
+      'icon': Icons.layers,
+      'color': const Color(0xFF00CEC9),
+      'screen': const Day80LessonView(),
     },
   ];
 
