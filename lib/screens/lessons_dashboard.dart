@@ -79,6 +79,7 @@ import 'day77_lesson.dart';
 import 'day78_lesson.dart';
 import 'day79_lesson.dart';
 import 'day80_lesson.dart';
+import 'day81_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -763,6 +764,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.layers,
       'color': const Color(0xFF00CEC9),
       'screen': const Day80LessonView(),
+    },
+    {
+      'day': 'Day 81',
+      'title': 'Dart FFI & Native Interop',
+      'description': 'Direct C/Rust bindings with dart:ffi, ffigen, Arena memory safety & Pigeon.',
+      'icon': Icons.memory,
+      'color': const Color(0xFFE17055),
+      'screen': const Day81LessonView(),
     },
   ];
 
