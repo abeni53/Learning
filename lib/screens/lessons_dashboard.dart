@@ -80,6 +80,7 @@ import 'day78_lesson.dart';
 import 'day79_lesson.dart';
 import 'day80_lesson.dart';
 import 'day81_lesson.dart';
+import 'day82_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -772,6 +773,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.memory,
       'color': const Color(0xFFE17055),
       'screen': const Day81LessonView(),
+    },
+    {
+      'day': 'Day 82',
+      'title': 'Store Release & Fastlane',
+      'description': 'Play Store & App Store pipelines, code signing, Fastlane match & staged rollouts.',
+      'icon': Icons.rocket_launch,
+      'color': const Color(0xFF0984E3),
+      'screen': const Day82LessonView(),
     },
   ];
 
