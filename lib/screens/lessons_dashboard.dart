@@ -81,6 +81,7 @@ import 'day79_lesson.dart';
 import 'day80_lesson.dart';
 import 'day81_lesson.dart';
 import 'day82_lesson.dart';
+import 'day83_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -781,6 +782,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.rocket_launch,
       'color': const Color(0xFF0984E3),
       'screen': const Day82LessonView(),
+    },
+    {
+      'day': 'Day 83',
+      'title': 'Golden Testing & Visual QA',
+      'description': 'Pixel regression tests with matchesGoldenFile, font loading & CI-safe matrices.',
+      'icon': Icons.compare,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day83LessonView(),
     },
   ];
 
