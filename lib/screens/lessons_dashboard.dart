@@ -82,6 +82,7 @@ import 'day80_lesson.dart';
 import 'day81_lesson.dart';
 import 'day82_lesson.dart';
 import 'day83_lesson.dart';
+import 'day84_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -790,6 +791,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.compare,
       'color': const Color(0xFF6C5CE7),
       'screen': const Day83LessonView(),
+    },
+    {
+      'day': 'Day 84',
+      'title': 'Integration & Patrol E2E',
+      'description': 'End-to-end device flows, Patrol native permission dialogs & CI device farms.',
+      'icon': Icons.verified_user,
+      'color': const Color(0xFF00B894),
+      'screen': const Day84LessonView(),
     },
   ];
 
