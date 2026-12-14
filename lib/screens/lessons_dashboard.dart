@@ -84,6 +84,7 @@ import 'day82_lesson.dart';
 import 'day83_lesson.dart';
 import 'day84_lesson.dart';
 import 'day85_lesson.dart';
+import 'day86_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -808,6 +809,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.speed,
       'color': const Color(0xFFE84393),
       'screen': const Day85LessonView(),
+    },
+    {
+      'day': 'Day 86',
+      'title': 'In-App Purchases',
+      'description': 'Subscriptions, entitlements, server-side receipt verification & store compliance.',
+      'icon': Icons.credit_card,
+      'color': const Color(0xFF00CEC9),
+      'screen': const Day86LessonView(),
     },
   ];
 
