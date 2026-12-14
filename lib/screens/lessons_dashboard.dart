@@ -83,6 +83,7 @@ import 'day81_lesson.dart';
 import 'day82_lesson.dart';
 import 'day83_lesson.dart';
 import 'day84_lesson.dart';
+import 'day85_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -799,6 +800,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.verified_user,
       'color': const Color(0xFF00B894),
       'screen': const Day84LessonView(),
+    },
+    {
+      'day': 'Day 85',
+      'title': 'App Startup & Bundle Size',
+      'description': 'Cold-start TTID optimization, --analyze-size, WebP/SVG assets & split APKs.',
+      'icon': Icons.speed,
+      'color': const Color(0xFFE84393),
+      'screen': const Day85LessonView(),
     },
   ];
 
