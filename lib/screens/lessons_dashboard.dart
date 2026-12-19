@@ -85,6 +85,7 @@ import 'day83_lesson.dart';
 import 'day84_lesson.dart';
 import 'day85_lesson.dart';
 import 'day86_lesson.dart';
+import 'day87_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -817,6 +818,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.credit_card,
       'color': const Color(0xFF00CEC9),
       'screen': const Day86LessonView(),
+    },
+    {
+      'day': 'Day 87',
+      'title': 'Impeller & Shaders',
+      'description': 'Custom GLSL fragment shaders, uniforms, AnimatedSampler & Impeller GPU pipelines.',
+      'icon': Icons.auto_awesome,
+      'color': const Color(0xFF6C5CE7),
+      'screen': const Day87LessonView(),
     },
   ];
 
