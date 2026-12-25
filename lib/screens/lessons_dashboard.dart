@@ -86,6 +86,7 @@ import 'day84_lesson.dart';
 import 'day85_lesson.dart';
 import 'day86_lesson.dart';
 import 'day87_lesson.dart';
+import 'day88_lesson.dart';
 
 class LessonsDashboard extends StatelessWidget {
   const LessonsDashboard({super.key});
@@ -826,6 +827,14 @@ class LessonsDashboard extends StatelessWidget {
       'icon': Icons.auto_awesome,
       'color': const Color(0xFF6C5CE7),
       'screen': const Day87LessonView(),
+    },
+    {
+      'day': 'Day 88',
+      'title': 'Drift SQL & Migrations',
+      'description': 'Type-safe SQLite, schemaVersion upgrades, indexing & batch transaction tuning.',
+      'icon': Icons.storage,
+      'color': const Color(0xFF00B894),
+      'screen': const Day88LessonView(),
     },
   ];
 
